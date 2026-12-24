@@ -3,8 +3,12 @@
 
 <p align="center">
 <a href="https://www.linkedin.com/in/sree-lakshmi-addepalli/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://sree-lakshmi-addepalli-7bwrayi.gamma.site/"><img src="https://img.shields.io/badge/Portfolio-4B5563?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://lakshmiaddepalli.github.io"><img src="https://img.shields.io/badge/Interactive_portfolio-3F3CBB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Interactive portfolio" /></a>
+<a href="https://sree-lakshmi-addepalli-7bwrayi.gamma.site/"><img src="https://img.shields.io/badge/Overview_deck-4B5563?style=for-the-badge&logoColor=white" alt="Overview deck" /></a>
 </p>
+
+> ### 👉 [lakshmiaddepalli.github.io](https://lakshmiaddepalli.github.io)
+> My interactive portfolio: **15 projects**, each with an architecture diagram and a problem → approach → result case study. You can ask it questions about my work, or paste a job description to see where my projects overlap.
 
 ## 🏃 Quick facts
 
@@ -45,6 +49,8 @@ flowchart LR
 - **spec-check agent** (Yahoo): checks production changes against their written spec
 - **Pipeline Cost Flow** (Yahoo): MCP agent that shows the cloud cost of each Airflow pipeline
 - **Yahoo Lens**: Chrome extension on Claude, built in 48 hours
+
+Architecture diagrams and case studies for each of these are on [my portfolio](https://lakshmiaddepalli.github.io/#projects).
 
 ## 🌍 Open source
 
