@@ -8,7 +8,7 @@
 </p>
 
 > ### 👉 [lakshmiaddepalli.github.io](https://lakshmiaddepalli.github.io)
-> **15 projects**, each with an architecture diagram and a problem → approach → result case study. Ask it about my work, or paste a job description to see where my projects overlap.
+> **20 projects**, each with an architecture diagram and a problem → approach → result case study. Ask it about my work, or paste a job description to see where my projects overlap.
 
 At Yahoo I lead work on **Context AI Copilot**, an LLM agent that answers questions about Yahoo's data from the trusted enterprise catalog, and own the agentic engineering track of the company-wide Agentic Development Program. Before that I built cloud and data infrastructure at Millennium and Diebold Nixdorf. I care about agents that are grounded, measurable and safe, and about bringing more women into AI engineering.
 
@@ -18,7 +18,7 @@ At Yahoo I lead work on **Context AI Copilot**, an LLM agent that answers questi
 |:---:|---|
 | **8+ years** | Building software, from banking and hedge-fund infrastructure to AI agents |
 | **4 companies** | Yahoo, Credit Suisse, Millennium and Diebold Nixdorf |
-| **15 projects** | Agents, platforms and research, with results below |
+| **20 projects** | Agents, platforms and research, with results below |
 | **2 AI awards** | Best Use of Yahoo AI 2026 and Coolest Learning Award 2025 |
 
 ## How I build agents
@@ -52,6 +52,11 @@ flowchart LR
 | **Multimodal retrieval** · Rob Fergus's Computer Vision course | Finds images from text queries using self-supervised features learned from Wikipedia | **33.67%** top-10 accuracy, on par with supervised models |
 | **[Chicago crime prediction](https://github.com/Lakshmiaddepalli/BigDataProject)** | Arrest-prediction model and a safe-places-to-live recommender on Spark | Built over six public datasets |
 | **Toxic comment classification** | Multi-label toxic comment detection, comparing CNN, LSTM and GRU models | **97.5%** (RNN) and **97.3%** (CNN) accuracy |
+| **Visual question answering survey** | Compares VQA systems from baselines to state of the art | CNNs, LSTMs and attention models |
+| **POS tagger and named entity recognizer** | Viterbi over Hidden Markov Models; Maximum Entropy with word embeddings | Built end to end |
+| **Image classifiers in PyTorch** | MNIST, CIFAR-10 and German traffic signs with a Spatial Transformer Network | Three classifiers |
+| **Multi-GPU deep learning training** | Distributed SGD across multiple GPUs, with hyperparameter profiling | PyTorch, CUDA, cuDNN |
+| **Replicated distributed database** | Multi-version concurrency control, deadlock detection, replication and recovery | Built from scratch in Python |
 
 ### Earlier roles and hackathons
 
@@ -83,10 +88,13 @@ Architecture diagrams and full case studies for all of these are on [my portfoli
 
 | | |
 |---|---|
-| **Agentic AI** | AI agents, multi-agent systems, MCP, tool use, agent evaluation |
-| **Context engineering** | RAG, enterprise catalogs, lineage, knowledge graphs |
+| **Agentic AI** | AI agents, agentic AI development, multi-agent systems, Model Context Protocol (MCP), tool use, prompt engineering, agent evaluation |
+| **LLMs and generative AI** | Large language models, generative AI, RAG, context engineering, LLM evaluation, AI safety and red-teaming, responsible AI |
+| **Machine learning** | Deep learning, PyTorch, NLP, transformers and BERT, attention, encoder-decoder models, computer vision |
 | **AI developer tools** | Claude Code, Cursor, GitHub Copilot, spec-driven workflows |
-| **Data and cloud platforms** | Airflow, Spark, BigQuery, AWS, GCP, Azure |
+| **Data platforms** | Airflow (Cloud Composer, MWAA), Spark, Flink, Hadoop, Hive, BigQuery, Dataflow, Dataproc, EMR, DataHub, Cloud Spanner |
+| **Cloud and infrastructure** | AWS, Google Cloud, Azure, Kubernetes, Docker, Terraform, Jenkins, Datadog, microservices, distributed systems |
+| **Languages** | Python, Java, Scala, C#, C, C++, JavaScript, Node.js |
 
 <p><img src="https://skillicons.dev/icons?i=python,go,java,cs,scala,pytorch,aws,gcp,azure,kubernetes,docker,terraform,githubactions,jenkins,elasticsearch,graphql" alt="Python, Go, Java, C#, Scala, PyTorch, AWS, GCP, Azure, Kubernetes, Docker, Terraform, GitHub Actions, Jenkins, Elasticsearch, GraphQL" /></p>
 
